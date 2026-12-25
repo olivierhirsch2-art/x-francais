@@ -2,15 +2,19 @@
 
 X traduit automatiquement des posts venus du monde entier et les glisse dans « Pour vous ». Ce petit script les retire de votre fil, ainsi que les publicités.
 
-![Mode d’emploi](mode-emploi.jpg)
+## Installation : deux clics, dans Firefox sur ordinateur
 
-## Installation
+Il n’y a aucun fichier à télécharger. Ouvrez cette page dans Firefox et cliquez sur les deux boutons, dans l’ordre.
 
-1. Dans Firefox, installez [Violentmonkey](https://addons.mozilla.org/fr/firefox/addon/violentmonkey/), une extension qui permet d’ajouter des scripts à un site.
-2. Ouvrez [x-francais.user.js](https://raw.githubusercontent.com/olivierhirsch2-art/x-francais/main/x-francais.user.js), puis confirmez l’installation.
-3. Rechargez X. Si rien ne change, videz le cache de Firefox et rechargez encore.
+[![1. Installer Violentmonkey](docs/bouton-1.svg)](https://addons.mozilla.org/fr/firefox/addon/violentmonkey/)
 
-Une étiquette bleue, en bas à gauche, affiche « FR : actif », puis le nombre de posts masqués. Un clic dessus la retire jusqu’au prochain chargement.
+Sur la page qui s’ouvre, cliquez sur « Ajouter à Firefox » et acceptez. Cette extension permet d’ajouter des scripts à un site. Revenez ensuite ici.
+
+[![2. Installer le script](docs/bouton-2.svg)](https://raw.githubusercontent.com/olivierhirsch2-art/x-francais/main/x-francais.user.js)
+
+Violentmonkey ouvre une page : cliquez sur son bouton d’installation. Si vous voyez seulement du code, Violentmonkey n’est pas encore installé : reprenez au bouton 1.
+
+**Enfin, rechargez X.** Une étiquette bleue, en bas à gauche, affiche « FR : actif », puis le nombre de posts masqués : le script fonctionne. Si elle n’apparaît pas, rechargez avec Ctrl + Maj + R. Un clic sur l’étiquette la retire jusqu’au prochain chargement.
 
 ## Désinstallation
 
@@ -56,6 +60,12 @@ Le script lit la langue et l’étiquette publicitaire que X attribue lui-même 
 ## Limites
 
 Le script a été essayé avec Firefox 161 et Violentmonkey 2.50 sur ordinateur. Il dépend de la structure interne de X, qui peut changer sans prévenir. Ce projet n’a aucun lien avec X.
+
+## Mode d’emploi en image
+
+![Mode d’emploi](docs/mode-emploi.jpg)
+
+[Version PDF](docs/mode-emploi.pdf)
 
 ## Licence
 
