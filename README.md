@@ -10,7 +10,7 @@ X traduit automatiquement des posts venus du monde entier et les glisse dans « 
 2. Ouvrez [x-francais.user.js](https://raw.githubusercontent.com/olivierhirsch2-art/x-francais/main/x-francais.user.js), puis confirmez l’installation.
 3. Rechargez X. Si rien ne change, videz le cache de Firefox et rechargez encore.
 
-Un compteur bleu, en bas à gauche, indique le nombre de posts masqués. Un clic dessus le retire jusqu’au prochain chargement.
+Une étiquette bleue, en bas à gauche, affiche « FR : actif », puis le nombre de posts masqués. Un clic dessus la retire jusqu’au prochain chargement.
 
 ## Désinstallation
 

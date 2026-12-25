@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         X en français seulement
 // @namespace    x-francais
-// @version      1.2.1
+// @version      1.2.2
 // @author       Olivier Hirsch
 // @license      MIT
 // @homepageURL  https://github.com/olivierhirsch2-art/x-francais
@@ -86,7 +86,7 @@
   }
   function filtrer(donnees, url) {
     const n = trier(donnees, /TweetDetail/.test(url) ? 'detail' : FIL.test(url) ? 'fil' : 'pub', 0);
-    if (n || vus) compteur();
+    compteur();
     return n;
   }
   // Petit compteur en bas à gauche : un clic le retire jusqu'au prochain chargement de X
@@ -97,13 +97,15 @@
     if (!etiquette) {
       etiquette = document.createElement('div');
       etiquette.id = 'x-francais-compteur';
-      etiquette.style.cssText = 'position:fixed;left:6px;bottom:6px;z-index:99999;padding:2px 7px;border-radius:9px;background:#1d5fd1;color:#fff;font:11px sans-serif;cursor:pointer;opacity:.75';
+      etiquette.style.cssText = 'position:fixed;left:6px;bottom:6px;z-index:2147483647;padding:2px 7px;border-radius:9px;background:#1d5fd1;color:#fff;font:11px sans-serif;cursor:pointer;opacity:.75';
       etiquette.onclick = () => { etiquette.remove(); etiquette = false; };
     }
-    etiquette.textContent = 'FR : ' + masques + ' masqués sur ' + vus + (SANS_PUB ? ' · pubs : ' + pubs : '');
-    // X reconstruit la page à l'ouverture : on replace l'étiquette une fois le calme revenu
-    for (const d of [0, 1500, 5000]) setTimeout(() => { if (etiquette && !etiquette.isConnected) document.body.append(etiquette); }, d);
+    etiquette.textContent = !vus && !pubs ? 'FR : actif' : 'FR : ' + masques + ' masqués sur ' + vus + (SANS_PUB ? ' · pubs : ' + pubs : '');
+    if (!etiquette.isConnected) document.body.append(etiquette);
   }
+  // Visible dès l'ouverture ; X reconstruit parfois sa page, on replace alors l'étiquette
+  compteur();
+  const veille = setInterval(() => { if (etiquette === false) clearInterval(veille); else if (!etiquette || !etiquette.isConnected) compteur(); }, 2000);
   function filtrerTexte(texte, url) {
     if (!FIL.test(url) && !/promoted_?metadata/i.test(texte)) return texte;
     try {
