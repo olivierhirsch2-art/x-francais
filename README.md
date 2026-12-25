@@ -12,6 +12,20 @@ X traduit automatiquement des posts venus du monde entier et les glisse dans « 
 
 Un compteur bleu, en bas à gauche, indique le nombre de posts masqués. Un clic dessus le retire jusqu’au prochain chargement.
 
+## Désinstallation
+
+**Pour une simple pause** : cliquez sur l’icône de Violentmonkey dans la barre de Firefox, puis sur le nom du script pour le désactiver. Rechargez X. Un nouveau clic le réactive.
+
+**Pour supprimer le script :**
+
+1. Cliquez sur l’icône de Violentmonkey, puis sur « Ouvrir le tableau de bord ».
+2. Sur la ligne « X en français seulement », cliquez sur l’icône de corbeille (« Supprimer »).
+3. Rechargez X : votre fil redevient comme avant.
+
+Violentmonkey conserve les scripts supprimés pendant 7 jours dans sa corbeille.
+
+**Pour retirer aussi Violentmonkey**, si vous n’utilisez pas d’autre script : tapez `about:addons` dans la barre d’adresse de Firefox, ouvrez « Extensions », puis choisissez « Supprimer » dans le menu « … » de Violentmonkey.
+
 ## Ce que le script retire
 
 - Dans le fil d’accueil et les réponses : les posts écrits dans une autre langue, même traduits en français.
